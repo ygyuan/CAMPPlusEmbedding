@@ -1,0 +1,14 @@
+README.md
+setup.py
+campplus_embedding/__init__.py
+campplus_embedding/cli.py
+campplus_embedding/layers.py
+campplus_embedding/model.py
+campplus_embedding/utils.py
+campplus_embedding.egg-info/PKG-INFO
+campplus_embedding.egg-info/SOURCES.txt
+campplus_embedding.egg-info/dependency_links.txt
+campplus_embedding.egg-info/entry_points.txt
+campplus_embedding.egg-info/requires.txt
+campplus_embedding.egg-info/top_level.txt
+test/test_spk_onnx.py
