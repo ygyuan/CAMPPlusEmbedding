@@ -1,10 +1,4 @@
 # Reverse Engineering of CAMPPlusEmbedding
-
-<div align="center">
-  <img src="https://arxiv.org/html/2407.04051v2/x1.png" alt="Description" width="35%" />
-  <p><em>Supervised Speaker Embeddings (CAMPPlusEmbedding)</em></p>
-</div>
-
 CAMPPlusEmbedding was initially introduced in CosyVoice [[Paper]](https://arxiv.org/abs/2407.04051v2) [[Repo]](https://github.com/FunAudioLLM/CosyVoice), it is a Supervised Speaker Embedding based on the pre-trained CAMPPlus model. However, the authors have no intention to open-source the PyTorch implementation of the CAMPPlusEmbedding, and only plan to release an ONNX file. Additionally, users aiming to fine-tune CosyVoice must extract speaker embeddings offline, with the batch size restricted to 1, a process that is notably time-consuming (refer to [[cosyvoice/tools/extract_speech_token.py]](https://github.com/FunAudioLLM/CosyVoice/blob/main/tools/extract_embedding.py)).
 
 This repository undertakes a reverse engineering of the CAMPPlusEmbedding, offering:
